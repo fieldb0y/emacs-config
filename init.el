@@ -38,7 +38,7 @@
                   init-editing     ; Russian layout, cua keys, brackets, backups
                   init-git         ; magit, diff-hl
                   init-prog        ; tree-sitter, eglot, flymake, languages
-                  init-claude      ; Claude Code: ghostel, claude-code-ide
+                  init_opencode    ; OpenCode: Ghostel side windows and session menu
                   init-windows))   ; compilation window, M-o (my-ace-window.el), winner
   (require module))
 

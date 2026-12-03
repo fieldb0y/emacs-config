@@ -39,5 +39,6 @@
 ;; Open that buffer in another window, not in the Claude side window.
 (setq server-window #'pop-to-buffer)
 
+
 (provide 'init-claude)
 ;;; init-claude.el ends here
